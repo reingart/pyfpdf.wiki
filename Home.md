@@ -1,6 +1,6 @@
 Welcome to the pyfpdf wiki!
 ---------------------------
 
-[FAQ](FAQ)
+(FAQ)[FAQ]
 
 (Roadmap)[Roadmap]
