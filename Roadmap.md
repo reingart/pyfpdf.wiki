@@ -12,6 +12,7 @@ Next version 1.8.x
 * pep-8
 * Drop python 2.6 support
 * Integrate unittest and [tox](https://tox.readthedocs.io/en/latest/)
+* Merge documentation into source code
 * Trying to support PDF/A
 * Support for 64k+ font ranges
 * Trying to support more fonts types
